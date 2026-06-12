@@ -1,0 +1,32 @@
+# Login/session files
+session_state.json
+.session_state.json
+*.json
+
+# Excel / company data
+*.xlsx
+*.xlsm
+*.xls
+
+# Browser/cache folders
+.browser_data/
+Default/
+component_crx_cache/
+extensions_crx_cache/
+GraphiteDawnCache/
+GrShaderCache/
+NativeMessagingHosts/
+Safe Browsing/
+
+# Debug/internal screenshots
+debug_*.png
+*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Mac
+.DS_Store
